@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarapharj Ansari — Portfolio</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- PARTICLES -->
+  <div id="particles"></div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-logo">Sarapharaj Ansari<span> . </span></div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="theme-btn" id="themeBtn">☀️ Light</button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+    <a href="#projects" onclick="closeMobile()">Projects</a>
+    <a href="#education" onclick="closeMobile()">Education</a>
+    <a href="#achievements" onclick="closeMobile()">Achievements</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+
+        <h1 class="hero-title">Hi, I'm <em>Sarapharaj</em><br />Ansari</h1>
+        <div class="typing-wrap"><span id="typed-text"></span><span class="cursor">|</span></div>
+        <p class="hero-desc">A passionate B.Tech CSE student from Lucknow, building the web one line of code at a time.
+          I love solving problems with data structures, crafting beautiful interfaces, and exploring the world of AI.
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary">✉ Get In Touch</a>
+          <a href="Sarapharaj_Ansari_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">👁
+            View Resume</a>
+          <a href="Sarapharaj_Ansari_Resume.pdf" class="btn btn-outline" download>⬇ Download CV</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <!-- <div class="stat-num">7.9</div>
+            <div class="stat-label">CGPA</div> -->
+          </div>
+          <div class="stat">
+            <!-- <div class="stat-num">4+</div>
+            <div class="stat-label">Skills</div> -->
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <div class="avatar-inner"><img src="profile-cutout.png" alt="Sarapharaj Ansari" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+
+      <h2 class="section-title">About Me</h2>
+      <div class="divider"></div>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>I'm <strong>Sarapharaj Ansari</strong>, a final-semester B.Tech Computer Science student at <strong>Bansal
+              Institute of Engineering and Technology, Lucknow</strong>. With a CGPA of 7.9, I've built a strong
+            foundation in core computer science concepts.</p>
+          <p>My journey in tech is driven by a genuine curiosity about how things work. I enjoy breaking down complex
+            problems using <strong>Data Structures & Algorithms</strong>, and I love building user-friendly interfaces
+            that look as good as they function.</p>
+          <p>Currently, I'm expanding my horizons into <strong>Artificial Intelligence & Machine Learning</strong> —
+            because I believe the future of tech is intelligent, and I want to be part of building it.</p>
+          <p>When I'm not coding, you'll find me participating in hackathons, learning new frameworks, or exploring the
+            latest trends in software development.</p>
+        </div>
+        <div class="about-cards">
+          <div class="about-card">
+            <div class="about-card-icon">🎓</div>
+            <div class="about-card-text">
+              <h4>B.Tech CSE</h4>
+              <p>BIET Lucknow — Final Semester</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">📍</div>
+            <div class="about-card-text">
+              <h4>Lucknow, UP</h4>
+              <p>Uttar Pradesh, India</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">💻</div>
+            <div class="about-card-text">
+              <h4>Frontend Developer</h4>
+              <p>HTML, CSS, JavaScript, React.js, Tailwind CSS</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">🤖</div>
+            <div class="about-card-text">
+              <h4>AI Learner</h4>
+              <p>Exploring ML & AI concepts</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">📧</div>
+            <div class="about-card-text">
+              <h4>sarfraj07202@gmail.com</h4>
+              <p>Open to opportunities</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">📞</div>
+            <div class="about-card-text">
+              <h4>+91 9682920950</h4>
+              <p>Call or WhatsApp</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="divider"></div>
+      <p class="section-sub">A snapshot of my current technical toolkit — growing every day.</p>
+      <div class="skills-grid reveal">
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" style="background:var(--accent-light);color:var(--accent)">⚙️</div>
+            <div class="skill-cat-title">Core Programming</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Java</span><span>80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".8"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Data Structures & Algorithms</span><span>75%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".75"></div>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">DSA</span>
+            <span class="skill-tag">Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" style="background:var(--accent-light);color:var(--accent)">🎨</div>
+            <div class="skill-cat-title">Frontend Development</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>HTML5</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>CSS3</span><span>80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".8"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>JavaScript</span><span>65%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".65"></div>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Responsive</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" style="background:var(--accent-light);color:var(--accent)">🤖</div>
+            <div class="skill-cat-title">Emerging Skills</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Artificial Intelligence</span><span>30%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".3"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Machine Learning (Learning)</span><span>20%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".2"></div>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">AI Concepts</span>
+            <span class="skill-tag">ML Basics</span>
+            <span class="skill-tag">In Progress 🚀</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon" style="background:var(--accent-light);color:var(--accent)">🛠️</div>
+            <div class="skill-cat-title">Tools & Platforms</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Git & Version Control</span><span>70%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".7"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>VS Code / IntelliJ</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width=".85"></div>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">IntelliJ</span>
+            <span class="skill-tag">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <h2 class="section-title">Projects</h2>
+      <div class="divider"></div>
+      <p class="section-sub">Featured full-stack &amp; machine learning projects from my GitHub.</p>
+      <div class="projects-grid reveal">
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <div style="font-size:2.8rem">🤖</div>
+              <p>Full-Stack · AI</p>
+            </div>
+            <div class="coming-soon-badge">JavaScript</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AI-Interview-Platform</h3>
+            <p class="project-desc">Full-stack AI interview &amp; recruitment platform with speech
+              synthesis/recognition, 5-dimension answer evaluation using Google Gemini AI, and PDF/DOCX resume ATS
+              parsing.</p>
+            <div class="project-tags">
+              <span class="project-tag">React 18</span>
+              <span class="project-tag">Spring Boot</span>
+              <span class="project-tag">Java 17</span>
+              <span class="project-tag">MongoDB</span>
+              <span class="project-tag">Gemini AI</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sarfraj009/AI-Interview-Platform" target="_blank" rel="noopener noreferrer"
+                class="project-link">GitHub</a>
+              <a href="https://backend-production-19dbd7b7.up.railway.app" target="_blank" rel="noopener noreferrer"
+                class="project-link project-link-live">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <div style="font-size:2.8rem">🎟️</div>
+              <p>Full-Stack · MERN</p>
+            </div>
+            <div class="coming-soon-badge">JavaScript</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Eventora — Event Booking</h3>
+            <p class="project-desc">Full-stack MERN event booking &amp; management platform with JWT/bcrypt
+              authentication, role-based access, organizer dashboards, and free/paid event booking management.</p>
+            <div class="project-tags">
+              <span class="project-tag">React.js</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">Express.js</span>
+              <span class="project-tag">MongoDB</span>
+              <span class="project-tag">JWT</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sarfraj009/Event-Booking-" target="_blank" rel="noopener noreferrer"
+                class="project-link">GitHub</a>
+              <a href="https://eventora-frontend-production-a45fb21c.up.railway.app" target="_blank"
+                rel="noopener noreferrer" class="project-link project-link-live">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <div style="font-size:2.8rem">🏠</div>
+              <p>Machine Learning</p>
+            </div>
+            <div class="coming-soon-badge">Python</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">House Price Prediction Pro</h3>
+            <p class="project-desc">Interactive ML dashboard comparing Random Forest, Gradient Boosting, Decision Tree
+              &amp; Linear Regression with feature importance, property comparison, EMI calculator, and PDF reports.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Streamlit</span>
+              <span class="project-tag">Scikit-learn</span>
+              <span class="project-tag">ML</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sarfraj009/House-Price-Prediction" target="_blank" rel="noopener noreferrer"
+                class="project-link">GitHub</a>
+              <a href="https://house-price-prediction-vbdn.onrender.com" target="_blank" rel="noopener noreferrer"
+                class="project-link project-link-live">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <div style="font-size:2.8rem">📧</div>
+              <p>NLP · Classification</p>
+            </div>
+            <div class="coming-soon-badge">Python</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Spam Email Detection</h3>
+            <p class="project-desc">Streamlit &amp; ML system classifying Spam vs Not Spam emails using TF-IDF
+              unigram/bigram features, Naive Bayes, Logistic Regression &amp; Random Forest with confidence scores and
+              analytics.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Streamlit</span>
+              <span class="project-tag">NLP</span>
+              <span class="project-tag">TF-IDF</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sarfraj009/spam-email-detection" target="_blank" rel="noopener noreferrer"
+                class="project-link">GitHub</a>
+              <a href="https://spam-email-detection-kalpana.streamlit.app/" target="_blank" rel="noopener noreferrer"
+                class="project-link project-link-live">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <div style="font-size:2.8rem">📈</div>
+              <p>Time-Series · ML</p>
+            </div>
+            <div class="coming-soon-badge">Python</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Stock Price Prediction</h3>
+            <p class="project-desc">ML web app predicting next-day closing stock prices from historical Yahoo Finance
+              data using moving-average features and Random Forest Regression with MAE, RMSE &amp; R² evaluation.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Streamlit</span>
+              <span class="project-tag">Yahoo Finance</span>
+              <span class="project-tag">Random Forest</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sarfraj009/stock_price_prediction" target="_blank" rel="noopener noreferrer"
+                class="project-link">GitHub</a>
+              <a href="https://stock-price-prediction-sarfraj.streamlit.app/" target="_blank" rel="noopener noreferrer"
+                class="project-link project-link-live">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div style="text-align:center;margin-top:2.2rem">
+        <a href="https://github.com/sarfraj009?tab=repositories" target="_blank" rel="noopener noreferrer"
+          style="color:var(--accent);font-size:.875rem;font-family:'JetBrains Mono',monospace">// View all repositories
+          on github.com/sarfraj009 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-inner">
+      <h2 class="section-title">Education</h2>
+      <div class="divider"></div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-date">2023 — Present</div>
+            <h3 class="timeline-title">Bansal Institute of Engineering and Technology</h3>
+            <p class="timeline-sub">Bachelor of Technology — Computer Science & Engineering · Lucknow, UP</p>
+            <div class="timeline-badge">🎓 CGPA: 7.9 / 10</div>
+            <p style="margin-top:.75rem;font-size:.875rem;color:var(--text2)">Final Semester · Specializing in Software
+              Development</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-date">Before 2023</div>
+            <h3 class="timeline-title">Senior Secondary Education (12th)</h3>
+            <p class="timeline-sub">Science Stream (PCM + Computer Science)</p>
+            <div class="timeline-badge">📚 Kushinagr, UP</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-date">Before 2021</div>
+            <h3 class="timeline-title">Secondary School Education (10th)</h3>
+            <p class="timeline-sub">General Studies</p>
+            <div class="timeline-badge">📚 Deoria, UP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="section-inner">
+      <h2 class="section-title">Achievements</h2>
+      <div class="divider"></div>
+      <div class="achievements-grid reveal">
+        <div class="ach-card">
+          <div class="ach-icon">⭐</div>
+          <h3 class="ach-title">Academic Excellence</h3>
+          <p class="ach-desc">Maintained a consistent CGPA of 7.9 throughout the B.Tech program, reflecting strong
+            dedication to academics and a deep understanding of core computer science fundamentals.</p>
+          <div class="ach-meta">// CGPA 7.9 / 10 · Final Semester</div>
+        </div>
+        <div class="ach-card">
+          <div class="ach-icon">🚀</div>
+          <h3 class="ach-title">Self-Driven Learning</h3>
+          <p class="ach-desc">Proactively learning Artificial Intelligence and Machine Learning beyond the curriculum,
+            staying ahead of industry trends and continuously expanding technical skills.</p>
+          <div class="ach-meta">// AI / ML · Ongoing</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="divider"></div>
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <h3>Let's work together</h3>
+          <p>Whether it's an internship opportunity, a project collaboration, or just a chat about tech — my inbox is
+            always open!</p>
+          <div class="contact-links">
+            <div class="contact-link">
+              <div class="contact-link-icon">📧</div>
+              <span>sarfraj07202@gmail.com</span>
+            </div>
+            <div class="contact-link">
+              <div class="contact-link-icon">📞</div>
+              <span>+91 9682920950</span>
+            </div>
+            <div class="contact-link">
+              <div class="contact-link-icon">📍</div>
+              <span>Lucknow, Uttar Pradesh, India</span>
+            </div>
+            <a class="contact-link" href="https://github.com/sarfraj009" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link-icon">🐙</div>
+              <span>github.com/sarfraj009</span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/sarapharaj-ansari-516725331" target="_blank"
+              rel="noopener noreferrer">
+              <div class="contact-link-icon">💼</div>
+              <span>linkedin.com/in/sarapharaj-ansari-516725331</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" onsubmit="return sendMail(event)">
+          <div class="form-group">
+            <label class="form-label" for="fname">Your Name</label>
+            <input type="text" class="form-input" id="fname" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="femail">Email Address</label>
+            <input type="email" class="form-input" id="femail" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="fsubject">Subject</label>
+            <input type="text" class="form-input" id="fsubject" name="subject" placeholder="Internship Opportunity" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="fmessage">Message</label>
+            <textarea class="form-textarea" id="fmessage" name="message"
+              placeholder="Hi Sarapharaj, I'd love to connect..." required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="form-submit" id="emailSubmitBtn">✉ Send Email</button>
+            <button type="button" class="form-submit form-submit-whatsapp" onclick="sendWhatsApp()">💬 Send on
+              WhatsApp</button>
+          </div>
+          <div class="form-success" id="formSuccess"></div>
+          <div class="form-error" id="formError"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-text">Designed & Built with ❤️ by <span>Sarapharaj Ansari</span> · Lucknow, India · 2025</p>
+  </footer>
+
+  <!-- SCROLL TOP -->
+  <button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
